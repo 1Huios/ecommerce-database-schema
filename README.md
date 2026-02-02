@@ -24,3 +24,4 @@ e-commerce system.
 1. Create the database:
    ```sql
    CREATE DATABASE ecommerce_db;
+[ECOMMERCE.sql](https://github.com/user-attachments/files/25004479/ECOMMERCE.sql)
